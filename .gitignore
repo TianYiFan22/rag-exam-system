@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 环境变量与密钥（只保留示例文件）
+.env
+.env.*
+!.env.example
+!**/.env.example
+backend/.env
+backend/.env.*
+
+# 本地数据（数据库、上传文件、备份、导出）
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sql.gz
+*.sql.bak
+*.dump
+*.bak
+uploads/
+backups/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+dist/
+build/
+
+# 日志
+*.log
+logs/
+.screenshots/
+
+# 证书与密钥
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets/
+docker-compose.override.yml
+
+# 打包产物
+*.zip
+*.7z
+*.tar.gz
+release/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
